@@ -16,11 +16,12 @@ It supports three different search algorithms and allows you to test them on mul
 
 ## Installation & Usage
 
-Clone the repository, change your directory, then compile and run the code!
+Clone the repository, change your directory/branch, then compile and run the code!
 
 ```bash
 git clone --recursive https://github.com/foreign-cobra/170Project1.git
 cd 170Project1
+git checkout EightPuzzleSolver
 g++ -o puzzle puzzle.cpp
 ./puzzle # Or puzzle.exe if you are on Windows
 
