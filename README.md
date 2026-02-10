@@ -21,7 +21,7 @@ Clone the repository, change your directory/branch, then compile and run the cod
 ```bash
 git clone --recursive https://github.com/foreign-cobra/170Project1.git
 cd 170Project1
-git checkout EightPuzzleSolver
+git checkout main
 g++ -o puzzle EightPuzzleSolver.cpp
 ./puzzle # Or puzzle.exe if you are on Windows
 
